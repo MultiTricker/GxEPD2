@@ -29,8 +29,8 @@ class GxEPD2_1160c_GDEY116Z91 : public GxEPD2_EPD
     static const bool hasFastPartialUpdate = false;
     static const uint16_t power_on_time = 100; // ms, e.g. 82001us
     static const uint16_t power_off_time = 250; // ms, e.g. 222001us
-    static const uint16_t full_refresh_time = 25000; // ms, e.g. 22780001us
-    static const uint16_t partial_refresh_time = 25000; // ms, e.g. 22780001us
+    static const uint16_t full_refresh_time = 30000; // ms, e.g. 22780001us
+    static const uint16_t partial_refresh_time = 30000; // ms, e.g. 22780001us
     // constructor
     GxEPD2_1160c_GDEY116Z91(int16_t cs, int16_t dc, int16_t rst, int16_t busy);
     // methods (virtual)
